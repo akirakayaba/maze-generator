@@ -1,0 +1,15 @@
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+X.....X.....................X
+XX......XXXXX.XXX.XXXXXXXXX.X
+X.......X...X...X.X.......X.X
+X.......X.X.XXXXX.X.XXXXX.X.X
+X.................X...X...X.X
+X...KKKKKKK.XXXXX.X.XXX.XXX.X
+X.X.KCCCCCK.X.....X.X...X...X
+XX..KCCCCCK.X.XXXXX.X.XXXXX.X
+X...KCCCCCK.X.....X.X.....X.O
+X...KKKKKKK.XXXXX.X.XXXXX.X.X
+X.....X...........X...X.X.X.X
+X.X.XXX....XXXXXXXXXX.X.X.X.X
+X.......X...............X.X.X
+XXXXXXXXXXXXXXXXXXXXXXXXXOXXX

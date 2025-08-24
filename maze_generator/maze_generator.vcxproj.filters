@@ -1,0 +1,150 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="TextureManager\C24BitBMPpixel.cpp">
+      <Filter>TextureManager</Filter>
+    </ClCompile>
+    <ClCompile Include="TextureManager\cBasicTextureManager.cpp">
+      <Filter>TextureManager</Filter>
+    </ClCompile>
+    <ClCompile Include="TextureManager\CTextureFromBMP.cpp">
+      <Filter>TextureManager</Filter>
+    </ClCompile>
+    <ClCompile Include="cLightHelper\cLightHelper.cpp">
+      <Filter>LightManager</Filter>
+    </ClCompile>
+    <ClCompile Include="cLightManager.cpp">
+      <Filter>LightManager</Filter>
+    </ClCompile>
+    <ClCompile Include="cShaderManager\cShader.cpp">
+      <Filter>ShaderManager</Filter>
+    </ClCompile>
+    <ClCompile Include="cShaderManager\cShaderManager.cpp">
+      <Filter>ShaderManager</Filter>
+    </ClCompile>
+    <ClCompile Include="cVAOManager\cVAOManager.cpp">
+      <Filter>VAOManager</Filter>
+    </ClCompile>
+    <ClCompile Include="LoadintoVao.cpp">
+      <Filter>VAOManager</Filter>
+    </ClCompile>
+    <ClCompile Include="cMeshObject.cpp">
+      <Filter>MeshManager</Filter>
+    </ClCompile>
+    <ClCompile Include="LayoutManager.cpp">
+      <Filter>LayoutManager</Filter>
+    </ClCompile>
+    <ClCompile Include="glfw_keyboard_callback_function.cpp">
+      <Filter>CallBackManager</Filter>
+    </ClCompile>
+    <ClCompile Include="glad.c">
+      <Filter>Globals</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Globals</Filter>
+    </ClCompile>
+    <ClCompile Include="LoadTextures.cpp">
+      <Filter>TextureManager\TextureHelper</Filter>
+    </ClCompile>
+    <ClCompile Include="LightManipulator.cpp">
+      <Filter>LightManager</Filter>
+    </ClCompile>
+    <ClCompile Include="cBasicFlyCamera.cpp">
+      <Filter>FlyCamera</Filter>
+    </ClCompile>
+    <ClCompile Include="mouse_keyboard_async.cpp">
+      <Filter>FlyCamera</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="TextureManager\C24BitBMPpixel.h">
+      <Filter>TextureManager</Filter>
+    </ClInclude>
+    <ClInclude Include="TextureManager\cBasicTextureManager.h">
+      <Filter>TextureManager</Filter>
+    </ClInclude>
+    <ClInclude Include="TextureManager\CTextureFromBMP.h">
+      <Filter>TextureManager</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils.cpp" />
+    <ClInclude Include="cLightHelper\cLightHelper.h">
+      <Filter>LightManager</Filter>
+    </ClInclude>
+    <ClInclude Include="cLightManager.h">
+      <Filter>LightManager</Filter>
+    </ClInclude>
+    <ClInclude Include="cShaderManager\cShaderManager.h">
+      <Filter>ShaderManager</Filter>
+    </ClInclude>
+    <ClInclude Include="cVAOManager\cVAOManager.h">
+      <Filter>VAOManager</Filter>
+    </ClInclude>
+    <ClInclude Include="LoadIntoVao.h">
+      <Filter>VAOManager</Filter>
+    </ClInclude>
+    <ClInclude Include="cMeshObject.h">
+      <Filter>MeshManager</Filter>
+    </ClInclude>
+    <ClInclude Include="LayoutManager.h">
+      <Filter>LayoutManager</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalOpenGL.h">
+      <Filter>Globals</Filter>
+    </ClInclude>
+    <ClInclude Include="LoadTextures.h">
+      <Filter>TextureManager\TextureHelper</Filter>
+    </ClInclude>
+    <ClInclude Include="LightManipulator.h">
+      <Filter>LightManager</Filter>
+    </ClInclude>
+    <ClInclude Include="cBasicFlyCamera.h">
+      <Filter>FlyCamera</Filter>
+    </ClInclude>
+    <ClInclude Include="mouse_keyboard_async.h">
+      <Filter>FlyCamera</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="assets\shaders\fragment_shader.glsl">
+      <Filter>VAOManager</Filter>
+    </None>
+    <None Include="assets\shaders\vertex_shader.glsl">
+      <Filter>VAOManager</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="TextureManager">
+      <UniqueIdentifier>{2d8d474e-d2be-4ac8-ab7c-c25031145ab2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="LightManager">
+      <UniqueIdentifier>{7aee4ce6-5681-42e0-8116-ced01d4fab97}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ShaderManager">
+      <UniqueIdentifier>{6f28a9c6-d8cf-4636-b052-d3eadd5892ec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="VAOManager">
+      <UniqueIdentifier>{8cd5108f-af98-4dd4-8cb4-5f98c0f7b64b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MeshManager">
+      <UniqueIdentifier>{5db9dd1d-d786-4e1b-9be9-007f85fc2c3b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="LayoutManager">
+      <UniqueIdentifier>{9bb1116a-0096-4aa9-a27f-ac6cf8bacdaa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CallBackManager">
+      <UniqueIdentifier>{f8db418d-aef3-4861-aa5a-698809e5aecd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Globals">
+      <UniqueIdentifier>{cc7ee6b2-0689-4160-bda5-2732c114d48f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TextureManager\TextureHelper">
+      <UniqueIdentifier>{41050ff7-a88d-4efe-a8b9-c9109951a202}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="FlyCamera">
+      <UniqueIdentifier>{589aea10-0b17-44d4-8ca3-aa98a72cbea5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="..\ReadMe.txt" />
+  </ItemGroup>
+</Project>
